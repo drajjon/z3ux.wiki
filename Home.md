@@ -6,3 +6,6 @@ PILLARS:
 SUBSYSTEMS:
 * [GPU](GPU)
 * [Z3EEPL](Z3EEPL)
+
+LICENSE:
+Z3ux is published under a ["CC BY-NC 4.0"](https://creativecommons.org/licenses/by-nc/4.0/) license by Alexis Janson (aka "drajjon") - see [LICENSE.md](https://github.com/drajjon/z3ux/blob/dev/LICENSE.md) in the main Z3ux repository for details.
