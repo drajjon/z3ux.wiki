@@ -2,6 +2,7 @@ Welcome to the Z3UX wiki!
 
 PILLARS:
 - Z3 games are optimized for "standard" gaming platforms (controls, resolution, compatibility)
+- Coding is best with instant feedback - play your game as fast as you can design and write it
 
 SUBSYSTEMS:
 * [GPU](GPU)
